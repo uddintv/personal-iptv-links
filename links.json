@@ -25,6 +25,10 @@
     },
     {
         "name": "BeIN",
+        "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+    },
+    {
+        "name": "BeIN",
         "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
     },
     {
@@ -34,10 +38,6 @@
     {
         "name": "BeIN",
         "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-    },
-    {
-        "name": "T SPORTS",
-        "url": "http://s7.merlive.am/Fastsports/index.m3u8"
     },
     {
         "name": "PTV",
